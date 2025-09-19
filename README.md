@@ -1,141 +1,155 @@
-# 🚀 Welcome to Z.ai Code Scaffold
+# Highlight AI API
 
-A modern, production-ready web application scaffold powered by cutting-edge technologies, designed to accelerate your development with [Z.ai](https://chat.z.ai)'s AI-powered coding assistance.
+安全、可靠的AI模型代理服务，提供OpenAI兼容接口。
 
-## ✨ Technology Stack
+## 功能特性
 
-This scaffold provides a robust foundation built with:
+### 🚀 核心功能
+- **API Key生成**: 通过授权代码安全生成API密钥
+- **模型验证**: 实时验证API Key有效性并显示可用模型
+- **多模型支持**: 支持多个AI模型提供商
+- **OpenAI兼容**: 完全兼容OpenAI API接口规范
 
-### 🎯 Core Framework
-- **⚡ Next.js 15** - The React framework for production with App Router
-- **📘 TypeScript 5** - Type-safe JavaScript for better developer experience
-- **🎨 Tailwind CSS 4** - Utility-first CSS framework for rapid UI development
+### 🔧 开发环境功能
+- **系统日志查看器**: 实时查看系统日志，支持多维度过滤
+- **日志管理**: 日志统计、文件管理、清理和轮换功能
+- **环境检测**: 自动识别开发/生产环境，动态调整功能显示
 
-### 🧩 UI Components & Styling
-- **🧩 shadcn/ui** - High-quality, accessible components built on Radix UI
-- **🎯 Lucide React** - Beautiful & consistent icon library
-- **🌈 Framer Motion** - Production-ready motion library for React
-- **🎨 Next Themes** - Perfect dark mode in 2 lines of code
+### 🛡️ 安全特性
+- **环境隔离**: 生产环境自动禁用敏感功能
+- **权限控制**: 基于API Key的访问控制
+- **日志保护**: 生产环境禁止日志文件访问
 
-### 📋 Forms & Validation
-- **🎣 React Hook Form** - Performant forms with easy validation
-- **✅ Zod** - TypeScript-first schema validation
+## 环境说明
 
-### 🔄 State Management & Data Fetching
-- **🐻 Zustand** - Simple, scalable state management
-- **🔄 TanStack Query** - Powerful data synchronization for React
-- **🌐 Axios** - Promise-based HTTP client
+### 开发环境
+- **域名特征**: `preview-*.space.z.ai` 或本地开发
+- **功能显示**: 主要功能 + 系统日志
+- **访问权限**: 完整功能访问
 
-### 🗄️ Database & Backend
-- **🗄️ Prisma** - Next-generation Node.js and TypeScript ORM
-- **🔐 NextAuth.js** - Complete open-source authentication solution
+### 生产环境  
+- **域名特征**: `*.space.z.ai`（非preview开头）
+- **功能显示**: 仅主要功能
+- **安全限制**: 系统日志功能禁用
 
-### 🎨 Advanced UI Features
-- **📊 TanStack Table** - Headless UI for building tables and datagrids
-- **🖱️ DND Kit** - Modern drag and drop toolkit for React
-- **📊 Recharts** - Redefined chart library built with React and D3
-- **🖼️ Sharp** - High performance image processing
+## 快速开始
 
-### 🌍 Internationalization & Utilities
-- **🌍 Next Intl** - Internationalization library for Next.js
-- **📅 Date-fns** - Modern JavaScript date utility library
-- **🪝 ReactUse** - Collection of essential React hooks for modern development
+### 1. 获取API Key
 
-## 🎯 Why This Scaffold?
+1. 点击"打开登录页面"按钮
+2. 完成登录流程
+3. 复制浏览器地址栏中的授权代码（code参数值）
+4. 粘贴授权代码到输入框并生成API Key
 
-- **🏎️ Fast Development** - Pre-configured tooling and best practices
-- **🎨 Beautiful UI** - Complete shadcn/ui component library with advanced interactions
-- **🔒 Type Safety** - Full TypeScript configuration with Zod validation
-- **📱 Responsive** - Mobile-first design principles with smooth animations
-- **🗄️ Database Ready** - Prisma ORM configured for rapid backend development
-- **🔐 Auth Included** - NextAuth.js for secure authentication flows
-- **📊 Data Visualization** - Charts, tables, and drag-and-drop functionality
-- **🌍 i18n Ready** - Multi-language support with Next Intl
-- **🚀 Production Ready** - Optimized build and deployment settings
-- **🤖 AI-Friendly** - Structured codebase perfect for AI assistance
+### 2. 验证API Key
 
-## 🚀 Quick Start
+1. 将生成的API Key粘贴到验证输入框
+2. 点击"测试"按钮
+3. 查看可用模型列表
+
+### 3. 使用API
 
 ```bash
-# Install dependencies
+# 获取模型列表
+curl -H "Authorization: Bearer YOUR_API_KEY" \
+     https://your-domain.com/api/v1/models
+
+# 聊天完成
+curl -H "Authorization: Bearer YOUR_API_KEY" \
+     -H "Content-Type: application/json" \
+     -d '{
+       "model": "gpt-4o",
+       "messages": [{"role": "user", "content": "Hello!"}]
+     }' \
+     https://your-domain.com/api/v1/chat/completions
+```
+
+## API 端点
+
+| 端点 | 方法 | 描述 |
+|------|------|------|
+| `/api/health` | GET | 健康检查 |
+| `/api/v1/models` | GET | 获取模型列表 |
+| `/api/v1/chat/completions` | POST | 聊天完成 |
+| `/api/login` | POST | 登录获取用户信息 |
+
+## 系统日志功能（开发环境）
+
+### 日志查看器
+- **日期过滤**: 按日期选择日志文件
+- **级别过滤**: 支持ERROR、WARN、INFO、DEBUG级别
+- **行数控制**: 可选择显示50/100/200/500行
+- **归档支持**: 可选择包含归档日志文件
+
+### 日志管理
+- **统计信息**: 文件数量、总大小、最早/最新文件
+- **文件列表**: 所有日志文件的详细信息
+- **清理操作**: 清理过期日志文件
+- **轮换操作**: 手动触发日志轮换
+
+## 技术栈
+
+- **框架**: Next.js 15 + TypeScript
+- **样式**: Tailwind CSS + shadcn/ui
+- **组件**: React 18 + Lucide Icons
+- **通知**: Sonner
+- **日志**: 自定义日志系统
+
+## 部署说明
+
+### 环境要求
+- Node.js 18+
+- 支持Next.js的托管平台
+
+### 部署步骤
+1. 克隆代码仓库
+2. 安装依赖：`npm install`
+3. 构建项目：`npm run build`
+4. 启动服务：`npm start`
+
+### 注意事项
+- 生产环境会自动禁用系统日志功能
+- 确保域名配置正确以触发环境检测
+- 日志文件需要有适当的读写权限
+
+## 开发指南
+
+### 本地开发
+```bash
+# 安装依赖
 npm install
 
-# Start development server
+# 启动开发服务器
 npm run dev
 
-# Build for production
-npm run build
-
-# Start production server
-npm start
+# 代码检查
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to see your application running.
-
-## 🤖 Powered by Z.ai
-
-This scaffold is optimized for use with [Z.ai](https://chat.z.ai) - your AI assistant for:
-
-- **💻 Code Generation** - Generate components, pages, and features instantly
-- **🎨 UI Development** - Create beautiful interfaces with AI assistance  
-- **🔧 Bug Fixing** - Identify and resolve issues with intelligent suggestions
-- **📝 Documentation** - Auto-generate comprehensive documentation
-- **🚀 Optimization** - Performance improvements and best practices
-
-Ready to build something amazing? Start chatting with Z.ai at [chat.z.ai](https://chat.z.ai) and experience the future of AI-powered development!
-
-## 📁 Project Structure
-
+### 项目结构
 ```
 src/
-├── app/                 # Next.js App Router pages
-├── components/          # Reusable React components
-│   └── ui/             # shadcn/ui components
-├── hooks/              # Custom React hooks
-└── lib/                # Utility functions and configurations
+├── app/                 # Next.js App Router
+│   ├── api/            # API 路由
+│   └── page.tsx        # 主页面
+├── components/         # React 组件
+│   └── ui/            # shadcn/ui 组件
+├── lib/               # 工具库
+└── ...
 ```
 
-## 🎨 Available Features & Components
+## 贡献
 
-This scaffold includes a comprehensive set of modern web development tools:
+项目开源，欢迎贡献代码和建议！
 
-### 🧩 UI Components (shadcn/ui)
-- **Layout**: Card, Separator, Aspect Ratio, Resizable Panels
-- **Forms**: Input, Textarea, Select, Checkbox, Radio Group, Switch
-- **Feedback**: Alert, Toast (Sonner), Progress, Skeleton
-- **Navigation**: Breadcrumb, Menubar, Navigation Menu, Pagination
-- **Overlay**: Dialog, Sheet, Popover, Tooltip, Hover Card
-- **Data Display**: Badge, Avatar, Calendar
+## 许可证
 
-### 📊 Advanced Data Features
-- **Tables**: Powerful data tables with sorting, filtering, pagination (TanStack Table)
-- **Charts**: Beautiful visualizations with Recharts
-- **Forms**: Type-safe forms with React Hook Form + Zod validation
+MIT License
 
-### 🎨 Interactive Features
-- **Animations**: Smooth micro-interactions with Framer Motion
-- **Drag & Drop**: Modern drag-and-drop functionality with DND Kit
-- **Theme Switching**: Built-in dark/light mode support
+## 作者
 
-### 🔐 Backend Integration
-- **Authentication**: Ready-to-use auth flows with NextAuth.js
-- **Database**: Type-safe database operations with Prisma
-- **API Client**: HTTP requests with Axios + TanStack Query
-- **State Management**: Simple and scalable with Zustand
-
-### 🌍 Production Features
-- **Internationalization**: Multi-language support with Next Intl
-- **Image Optimization**: Automatic image processing with Sharp
-- **Type Safety**: End-to-end TypeScript with Zod validation
-- **Essential Hooks**: 100+ useful React hooks with ReactUse for common patterns
-
-## 🤝 Get Started with Z.ai
-
-1. **Clone this scaffold** to jumpstart your project
-2. **Visit [chat.z.ai](https://chat.z.ai)** to access your AI coding assistant
-3. **Start building** with intelligent code generation and assistance
-4. **Deploy with confidence** using the production-ready setup
+由 [三文鱼](https://linux.do/u/462642146/summary) 开发
 
 ---
 
-Built with ❤️ for the developer community. Supercharged by [Z.ai](https://chat.z.ai) 🚀
+🐟 感谢使用 Highlight 2 API 代理服务
