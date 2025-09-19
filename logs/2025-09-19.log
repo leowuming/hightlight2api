@@ -51,3 +51,11 @@
 [2025-09-19T07:56:13.886Z] [INFO] [LogsManageAPI] Logs management request received | Data: {"action":"stats"}
 [2025-09-19T07:56:13.899Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-19","lines":100,"level":"ALL","includeArchive":false}
 [2025-09-19T07:56:13.900Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-19","level":"ALL","includeArchive":false,"isArchive":false,"totalLines":49,"filteredLines":49,"returnedLines":49}
+[2025-09-19T09:08:10.574Z] [INFO] [LogsManageAPI] Logs management request received | Data: {"action":"stats"}
+[2025-09-19T09:08:10.577Z] [INFO] [LogsManageAPI] Logs management request received | Data: {"action":"files"}
+[2025-09-19T09:08:10.590Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-19","lines":100,"level":"ALL","includeArchive":false}
+[2025-09-19T09:08:10.590Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-19","level":"ALL","includeArchive":false,"isArchive":false,"totalLines":53,"filteredLines":53,"returnedLines":53}
+[2025-09-19T09:11:09.683Z] [INFO] [LogsManageAPI] Logs management request received | Data: {"action":"stats"}
+[2025-09-19T09:11:09.692Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-19","lines":100,"level":"ALL","includeArchive":false}
+[2025-09-19T09:11:09.692Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-19","level":"ALL","includeArchive":false,"isArchive":false,"totalLines":58,"filteredLines":58,"returnedLines":58}
+[2025-09-19T09:11:09.704Z] [INFO] [LogsManageAPI] Logs management request received | Data: {"action":"files"}
