@@ -1,0 +1,114 @@
+[2025-09-18T01:37:57.248Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T01:37:57.249Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":0,"filteredLines":0,"returnedLines":0}
+[2025-09-18T01:47:27.873Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T01:47:27.874Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":2,"filteredLines":2,"returnedLines":2}
+[2025-09-18T01:47:32.007Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T01:47:32.008Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":4,"filteredLines":4,"returnedLines":4}
+[2025-09-18T01:47:40.139Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":true}
+[2025-09-18T01:47:40.140Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":true,"isArchive":false,"totalLines":6,"filteredLines":6,"returnedLines":6}
+[2025-09-18T01:47:41.887Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T01:47:41.887Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":8,"filteredLines":8,"returnedLines":8}
+[2025-09-18T01:47:43.374Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":true}
+[2025-09-18T01:47:43.374Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":true,"isArchive":false,"totalLines":10,"filteredLines":10,"returnedLines":10}
+[2025-09-18T01:47:45.099Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T01:47:45.100Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":12,"filteredLines":12,"returnedLines":12}
+[2025-09-18T02:06:21.173Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T02:06:21.173Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":14,"filteredLines":14,"returnedLines":14}
+[2025-09-18T02:06:39.950Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T02:06:39.950Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":16,"filteredLines":16,"returnedLines":16}
+[2025-09-18T02:08:35.332Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T02:08:35.333Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":18,"filteredLines":18,"returnedLines":18}
+[2025-09-18T12:17:37.726Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T12:17:37.727Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":20,"filteredLines":20,"returnedLines":20}
+[2025-09-18T13:34:20.955Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:34:20.956Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":22,"filteredLines":22,"returnedLines":22}
+[2025-09-18T13:34:22.940Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:34:22.940Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":24,"filteredLines":24,"returnedLines":24}
+[2025-09-18T13:34:35.418Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:34:35.419Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":26,"filteredLines":26,"returnedLines":26}
+[2025-09-18T13:34:36.379Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:34:36.380Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":28,"filteredLines":28,"returnedLines":28}
+[2025-09-18T13:34:37.022Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:34:37.022Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":30,"filteredLines":30,"returnedLines":30}
+[2025-09-18T13:34:37.437Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:34:37.438Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":32,"filteredLines":32,"returnedLines":32}
+[2025-09-18T13:34:37.845Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:34:37.845Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":34,"filteredLines":34,"returnedLines":34}
+[2025-09-18T13:34:38.225Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:34:38.225Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":36,"filteredLines":36,"returnedLines":36}
+[2025-09-18T13:35:15.402Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:35:15.402Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":38,"filteredLines":38,"returnedLines":38}
+[2025-09-18T13:36:32.895Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K5BM7NY2XZFRV3M7QV2Q7VS7"}
+[2025-09-18T13:36:33.825Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T13:36:38.944Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:36:38.944Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":42,"filteredLines":42,"returnedLines":42}
+[2025-09-18T13:37:12.820Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58MHNMK2K1K84J6MC2DN643","model":"gemini-2.5-flash","messageCount":1,"isStream":false}
+[2025-09-18T13:37:12.822Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58MB4NP83YW2N9AZPKA6304","model":"gemini-2.5-flash","messageCount":1,"isStream":false}
+[2025-09-18T13:37:12.823Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58KGN6T23XFS1Z6J0SV5HMG","model":"gemini-2.5-flash","messageCount":1,"isStream":false}
+[2025-09-18T13:37:12.824Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58MD5AFKPDKDTGFZWSTQG9R","model":"gemini-2.5-flash","messageCount":1,"isStream":false}
+[2025-09-18T13:37:12.825Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58MF2NA71J4PSCCQA89A30W","model":"gemini-2.5-flash","messageCount":1,"isStream":false}
+[2025-09-18T13:37:12.826Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58MKMFSW39P2VGR873HXRFA","model":"gemini-2.5-flash","messageCount":1,"isStream":false}
+[2025-09-18T13:37:15.655Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58MHNMK2K1K84J6MC2DN643","model":"gemini-2.5-flash"}
+[2025-09-18T13:37:15.798Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58MD5AFKPDKDTGFZWSTQG9R","model":"gemini-2.5-flash"}
+[2025-09-18T13:37:16.512Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58MKMFSW39P2VGR873HXRFA","model":"gemini-2.5-flash"}
+[2025-09-18T13:37:16.523Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58KGN6T23XFS1Z6J0SV5HMG","model":"gemini-2.5-flash"}
+[2025-09-18T13:37:16.585Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58MB4NP83YW2N9AZPKA6304","model":"gemini-2.5-flash"}
+[2025-09-18T13:37:16.670Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58MF2NA71J4PSCCQA89A30W","model":"gemini-2.5-flash"}
+[2025-09-18T13:38:05.223Z] [INFO] [LogsAPI] Logs request received | Data: {"date":"2025-09-18","lines":100,"level":null,"includeArchive":false}
+[2025-09-18T13:38:05.224Z] [INFO] [LogsAPI] Logs retrieved successfully | Data: {"date":"2025-09-18","level":null,"includeArchive":false,"isArchive":false,"totalLines":56,"filteredLines":56,"returnedLines":56}
+[2025-09-18T15:35:44.097Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MB4NP83YW2N9AZPKA6304"}
+[2025-09-18T15:35:45.081Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T15:57:16.553Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58MD5AFKPDKDTGFZWSTQG9R","model":"claude-sonnet-4-20250514","messageCount":7,"isStream":true}
+[2025-09-18T15:57:18.299Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58MD5AFKPDKDTGFZWSTQG9R","model":"claude-sonnet-4-20250514"}
+[2025-09-18T16:22:02.103Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MD5AFKPDKDTGFZWSTQG9R"}
+[2025-09-18T16:22:02.916Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:47.633Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MHNMK2K1K84J6MC2DN643"}
+[2025-09-18T16:22:48.059Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:54.334Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MKMFSW39P2VGR873HXRFA"}
+[2025-09-18T16:22:54.737Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:55.434Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58KGN6T23XFS1Z6J0SV5HMG"}
+[2025-09-18T16:22:55.819Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:56.591Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MB4NP83YW2N9AZPKA6304"}
+[2025-09-18T16:22:56.688Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MD5AFKPDKDTGFZWSTQG9R"}
+[2025-09-18T16:22:56.689Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:56.995Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:57.080Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MF2NA71J4PSCCQA89A30W"}
+[2025-09-18T16:22:57.204Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MHNMK2K1K84J6MC2DN643"}
+[2025-09-18T16:22:57.205Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:57.276Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MKMFSW39P2VGR873HXRFA"}
+[2025-09-18T16:22:57.277Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:57.507Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:58.182Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58KGN6T23XFS1Z6J0SV5HMG"}
+[2025-09-18T16:22:58.182Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:58.363Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MB4NP83YW2N9AZPKA6304"}
+[2025-09-18T16:22:58.363Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:58.603Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MD5AFKPDKDTGFZWSTQG9R"}
+[2025-09-18T16:22:58.604Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:58.807Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MF2NA71J4PSCCQA89A30W"}
+[2025-09-18T16:22:58.807Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:59.169Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MHNMK2K1K84J6MC2DN643"}
+[2025-09-18T16:22:59.170Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:59.192Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MKMFSW39P2VGR873HXRFA"}
+[2025-09-18T16:22:59.192Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:59.230Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58KGN6T23XFS1Z6J0SV5HMG"}
+[2025-09-18T16:22:59.230Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:59.563Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MB4NP83YW2N9AZPKA6304"}
+[2025-09-18T16:22:59.564Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:22:59.833Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MD5AFKPDKDTGFZWSTQG9R"}
+[2025-09-18T16:22:59.834Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:23:00.014Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MF2NA71J4PSCCQA89A30W"}
+[2025-09-18T16:23:00.014Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:47:45.091Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58KGN6T23XFS1Z6J0SV5HMG","model":"claude-sonnet-4-20250514","messageCount":2,"isStream":true}
+[2025-09-18T16:47:46.998Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58KGN6T23XFS1Z6J0SV5HMG","model":"claude-sonnet-4-20250514"}
+[2025-09-18T16:48:32.867Z] [INFO] [ModelsAPI] Models request received | Data: {"userId":"user_01K58MB4NP83YW2N9AZPKA6304"}
+[2025-09-18T16:48:33.639Z] [INFO] [ModelsAPI] Models retrieved successfully | Data: {"modelCount":15}
+[2025-09-18T16:48:46.588Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58MD5AFKPDKDTGFZWSTQG9R","model":"claude-sonnet-4-20250514","messageCount":2,"isStream":true}
+[2025-09-18T16:48:48.086Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58MD5AFKPDKDTGFZWSTQG9R","model":"claude-sonnet-4-20250514"}
+[2025-09-18T16:48:58.234Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58MF2NA71J4PSCCQA89A30W","model":"claude-sonnet-4-20250514","messageCount":2,"isStream":true}
+[2025-09-18T16:48:59.723Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58MF2NA71J4PSCCQA89A30W","model":"claude-sonnet-4-20250514"}
+[2025-09-18T16:49:13.215Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58MHNMK2K1K84J6MC2DN643","model":"gemini-2.5-pro","messageCount":2,"isStream":true}
+[2025-09-18T16:49:14.792Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58MHNMK2K1K84J6MC2DN643","model":"gemini-2.5-pro"}
+[2025-09-18T16:49:50.048Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58MKMFSW39P2VGR873HXRFA","model":"gpt-4o","messageCount":2,"isStream":true}
+[2025-09-18T16:49:51.692Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58MKMFSW39P2VGR873HXRFA","model":"gpt-4o"}
+[2025-09-18T16:50:29.776Z] [INFO] [ChatAPI] Chat completion request received | Data: {"userId":"user_01K58KGN6T23XFS1Z6J0SV5HMG","model":"o3","messageCount":2,"isStream":true}
+[2025-09-18T16:50:31.244Z] [INFO] [ChatAPI] Chat completion completed successfully | Data: {"userId":"user_01K58KGN6T23XFS1Z6J0SV5HMG","model":"o3"}
